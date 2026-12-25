@@ -49,6 +49,12 @@ tei-pipeline pca-axis \
 tei-pipeline check-public .
 ```
 
+로컬에 최종 결과 CSV가 있으면 결합 방식별 민감도를 다시 계산할 수 있습니다.
+
+```bash
+python scripts/check_scaling_sensitivity.py --final-results path/to/final_results.csv
+```
+
 ## 검증 계약
 
 - 최종 행정동 테이블은 정확히 426행이어야 합니다.
